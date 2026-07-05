@@ -1,0 +1,34 @@
+# Local Codex / agent metadata
+.agents/
+.codex/
+.codebase-memory/
+
+# Preserved nested repository metadata
+MDK-ARM/.git_nested_backup/
+
+# Keil uVision user files
+*.uvguix.*
+*.uvgui.*
+*.uvgui
+
+# Keil build output
+MDK-ARM/OLED_RTC/
+*.axf
+*.bin
+*.crf
+*.d
+*.dep
+*.elf
+*.hex
+*.htm
+*.iex
+*.lnp
+*.lst
+*.map
+*.o
+*.sct
+
+# Debug and temporary files
+*.bak
+*.tmp
+*.log
